@@ -1,79 +1,23 @@
 {
-  "month": "2026-10",
+  "month": "2026-12",
   "ninja": {
     "count": 0,
     "lastTs": 0
   },
   "gold": {
-    "count": 9,
-    "lastTs": 1793120269
+    "count": 1,
+    "lastTs": 1796306473
   },
   "ff": {
-    "lastTs": 1793120269
+    "lastTs": 1796306473
   },
   "history": [
     {
-      "ts": 1790960233,
+      "ts": 1796306473,
       "ninjaUsed": 0,
       "goldUsed": 1,
       "ninjaTot": 0,
       "goldTot": 1
-    },
-    {
-      "ts": 1791993917,
-      "ninjaUsed": 0,
-      "goldUsed": 1,
-      "ninjaTot": 0,
-      "goldTot": 2
-    },
-    {
-      "ts": 1792079572,
-      "ninjaUsed": 0,
-      "goldUsed": 1,
-      "ninjaTot": 0,
-      "goldTot": 3
-    },
-    {
-      "ts": 1792165277,
-      "ninjaUsed": 0,
-      "goldUsed": 1,
-      "ninjaTot": 0,
-      "goldTot": 4
-    },
-    {
-      "ts": 1792511812,
-      "ninjaUsed": 0,
-      "goldUsed": 1,
-      "ninjaTot": 0,
-      "goldTot": 5
-    },
-    {
-      "ts": 1792599225,
-      "ninjaUsed": 0,
-      "goldUsed": 1,
-      "ninjaTot": 0,
-      "goldTot": 6
-    },
-    {
-      "ts": 1792685523,
-      "ninjaUsed": 0,
-      "goldUsed": 1,
-      "ninjaTot": 0,
-      "goldTot": 7
-    },
-    {
-      "ts": 1792771327,
-      "ninjaUsed": 0,
-      "goldUsed": 1,
-      "ninjaTot": 0,
-      "goldTot": 8
-    },
-    {
-      "ts": 1793120269,
-      "ninjaUsed": 0,
-      "goldUsed": 1,
-      "ninjaTot": 0,
-      "goldTot": 9
     }
   ]
 }
