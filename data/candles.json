@@ -1,8 +1,8 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-03T15:44:40.169Z",
-    "fetchedAtET": "12/3/2026, 5:44:39 AM ET",
-    "fetchedAtTs": 1796312679,
+    "fetchedAt": "2026-12-17T17:24:23.334Z",
+    "fetchedAtET": "12/17/2026, 7:24:23 AM ET",
+    "fetchedAtTs": 1797528262,
     "isManual": false,
     "ninja": {
       "usage": 0,
@@ -12,24 +12,24 @@
       "status": "OK"
     },
     "gold": {
-      "usage": 2,
+      "usage": 3,
       "limit": 90,
       "hardStop": 95,
-      "pct": "2.2%",
+      "pct": "3.3%",
       "status": "OK"
     }
   },
   "spot": {
-    "price": 3764.785,
-    "ask": 3765.38,
-    "bid": 3764.7,
-    "high": 3778.02,
-    "low": 3637.835,
-    "open": 3660.865,
-    "change": 103.92,
-    "changePct": 2.84,
-    "spread": 0.68,
-    "fetchedAtET": "12/3/2026, 5:44:39 AM ET",
+    "price": 3693.59,
+    "ask": 3693.79,
+    "bid": 3693.05,
+    "high": 3698.805,
+    "low": 3652.94,
+    "open": 3657.98,
+    "change": 35.61,
+    "changePct": 0.97,
+    "spread": 0.74,
+    "fetchedAtET": "12/17/2026, 7:24:23 AM ET",
     "derivedFromCandles": false
   },
   "candles1h": [],
@@ -42,7 +42,7 @@
     "m15Reason": "Not enough candles",
     "aligned": false,
     "direction": "Rng",
-    "detectedAt": "2026-12-03T15:44:40.169Z"
+    "detectedAt": "2026-12-17T17:24:23.334Z"
   },
   "news": []
 }
